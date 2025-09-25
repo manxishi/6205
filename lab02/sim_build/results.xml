@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1757800745" />
+    <testcase name="test_a" classname="test_ssc" file="/Users/maggieshi/Desktop/6205/lab02/sim/test_ssc.py" lineno="14" time="0.01387786865234375" sim_time_ns="6020.001" ratio_time="433784.26117207255" />
+  </testsuite>
+</testsuites>

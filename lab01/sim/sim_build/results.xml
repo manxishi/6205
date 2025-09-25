@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1757387483" />
+    <testcase name="pwm_duty_test_visual" classname="test_rgb_controller" file="/Users/maggieshi/Desktop/6205/lab01/sim/test_rgb_controller.py" lineno="75" time="0.026974201202392578" sim_time_ns="9015.001" ratio_time="334208.26560752356" />
+  </testsuite>
+</testsuites>

@@ -1,0 +1,86 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (lin64) Build 6140274 Wed May 21 22:58:25 MDT 2025
+| Date         : Tue Sep  9 17:00:44 2025
+| Host         : eecs-digital-34 running 64-bit Ubuntu 24.04.3 LTS
+| Command      : report_timing -file obj/post_route_timing.rpt
+| Design       : top_level
+| Device       : 7s50-csga324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             3.797ns  (required time - arrival time)
+  Source:                 rgb_ctrl/green_pwm/mc/count_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by gclk  {rise@0.000ns fall@4.000ns period=10.000ns})
+  Destination:            rgb_ctrl/green_pwm/mc/count_reg[24]/R
+                            (rising edge-triggered cell FDRE clocked by gclk  {rise@0.000ns fall@4.000ns period=10.000ns})
+  Path Group:             gclk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (gclk rise@10.000ns - gclk rise@0.000ns)
+  Data Path Delay:        5.628ns  (logic 1.650ns (29.316%)  route 3.978ns (70.684%))
+  Logic Levels:           6  (CARRY4=4 LUT2=2)
+  Clock Path Skew:        -0.015ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.762ns = ( 14.762 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.047ns
+    Clock Pessimism Removal (CPR):    0.270ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock gclk rise edge)       0.000     0.000 r  
+    N15                                               0.000     0.000 r  clk_100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk_100mhz
+    N15                  IBUF (Prop_ibuf_I_O)         1.440     1.440 r  clk_100mhz_IBUF_inst/O
+                         net (fo=1, routed)           1.972     3.412    clk_100mhz_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.508 r  clk_100mhz_IBUF_BUFG_inst/O
+                         net (fo=112, routed)         1.539     5.047    rgb_ctrl/green_pwm/mc/CLK
+    SLICE_X10Y76         FDRE                                         r  rgb_ctrl/green_pwm/mc/count_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X10Y76         FDRE (Prop_fdre_C_Q)         0.518     5.565 r  rgb_ctrl/green_pwm/mc/count_reg[2]/Q
+                         net (fo=5, routed)           0.992     6.557    rgb_ctrl/green_pwm/mc/count_reg[2]
+    SLICE_X8Y78          LUT2 (Prop_lut2_I0_O)        0.124     6.681 r  rgb_ctrl/green_pwm/mc/count1_carry_i_4__0/O
+                         net (fo=1, routed)           0.000     6.681    rgb_ctrl/green_pwm/mc/count1_carry_i_4__0_n_0
+    SLICE_X8Y78          CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533     7.214 r  rgb_ctrl/green_pwm/mc/count1_carry/CO[3]
+                         net (fo=1, routed)           0.000     7.214    rgb_ctrl/green_pwm/mc/count1_carry_n_0
+    SLICE_X8Y79          CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     7.331 r  rgb_ctrl/green_pwm/mc/count1_carry__0/CO[3]
+                         net (fo=1, routed)           0.000     7.331    rgb_ctrl/green_pwm/mc/count1_carry__0_n_0
+    SLICE_X8Y80          CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     7.448 r  rgb_ctrl/green_pwm/mc/count1_carry__1/CO[3]
+                         net (fo=1, routed)           0.000     7.448    rgb_ctrl/green_pwm/mc/count1_carry__1_n_0
+    SLICE_X8Y81          CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     7.565 r  rgb_ctrl/green_pwm/mc/count1_carry__2/CO[3]
+                         net (fo=1, routed)           1.307     8.872    rgb_ctrl/green_pwm/mc/count1_carry__2_n_0
+    SLICE_X9Y76          LUT2 (Prop_lut2_I1_O)        0.124     8.996 r  rgb_ctrl/green_pwm/mc/count[0]_i_1__0/O
+                         net (fo=32, routed)          1.679    10.675    rgb_ctrl/green_pwm/mc/count[0]_i_1__0_n_0
+    SLICE_X10Y82         FDRE                                         r  rgb_ctrl/green_pwm/mc/count_reg[24]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock gclk rise edge)      10.000    10.000 r  
+    N15                                               0.000    10.000 r  clk_100mhz (IN)
+                         net (fo=0)                   0.000    10.000    clk_100mhz
+    N15                  IBUF (Prop_ibuf_I_O)         1.370    11.370 r  clk_100mhz_IBUF_inst/O
+                         net (fo=1, routed)           1.868    13.238    clk_100mhz_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    13.329 r  clk_100mhz_IBUF_BUFG_inst/O
+                         net (fo=112, routed)         1.433    14.762    rgb_ctrl/green_pwm/mc/CLK
+    SLICE_X10Y82         FDRE                                         r  rgb_ctrl/green_pwm/mc/count_reg[24]/C
+                         clock pessimism              0.270    15.032    
+                         clock uncertainty           -0.035    14.996    
+    SLICE_X10Y82         FDRE (Setup_fdre_C_R)       -0.524    14.472    rgb_ctrl/green_pwm/mc/count_reg[24]
+  -------------------------------------------------------------------
+                         required time                         14.472    
+                         arrival time                         -10.675    
+  -------------------------------------------------------------------
+                         slack                                  3.797    
+
+
+
+

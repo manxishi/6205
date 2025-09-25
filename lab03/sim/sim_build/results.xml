@@ -1,0 +1,9 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1758604543" />
+    <testcase name="rx_basic_smoke" classname="test_uart_receive" file="/Users/maggieshi/Desktop/6205/lab03/sim/test_uart_receive.py" lineno="68" time="0.004633188247680664" sim_time_ns="1230.001" ratio_time="265476.15470097255" />
+    <testcase name="rx_back_to_back_bytes" classname="test_uart_receive" file="/Users/maggieshi/Desktop/6205/lab03/sim/test_uart_receive.py" lineno="114" time="0.014153003692626953" sim_time_ns="5140.001" ratio_time="363173.8612968566" />
+    <testcase name="rx_ignores_short_start_glitch" classname="test_uart_receive" file="/Users/maggieshi/Desktop/6205/lab03/sim/test_uart_receive.py" lineno="147" time="0.0006000995635986328" sim_time_ns="200.0009999999993" ratio_time="333279.6957902253" />
+    <testcase name="rx_rejects_bad_stop_bit" classname="test_uart_receive" file="/Users/maggieshi/Desktop/6205/lab03/sim/test_uart_receive.py" lineno="181" time="0.0062808990478515625" sim_time_ns="2340.001000000001" ratio_time="372558.28857819637" />
+  </testsuite>
+</testsuites>

@@ -1,0 +1,30 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (lin64) Build 6140274 Wed May 21 22:58:25 MDT 2025
+| Date         : Wed Sep 17 14:05:50 2025
+| Host         : eecs-digital-05 running 64-bit Ubuntu 24.04.3 LTS
+| Command      : report_utilization -file obj/post_synth_util.rpt -hierarchical -hierarchical_depth 4
+| Design       : top_level
+| Device       : xc7s50csga324-1
+| Speed File   : -1
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++---------------+----------------+------------+------------+---------+------+-----+--------+--------+------------+
+|    Instance   |     Module     | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
++---------------+----------------+------------+------------+---------+------+-----+--------+--------+------------+
+| top_level     |          (top) |        211 |        211 |       0 |    0 | 243 |      0 |      0 |          0 |
+|   (top_level) |          (top) |          2 |          2 |       0 |    0 |  29 |      0 |      0 |          0 |
+|   mrgbc       | rgb_controller |        129 |        129 |       0 |    0 | 120 |      0 |      0 |          0 |
++---------------+----------------+------------+------------+---------+------+-----+--------+--------+------------+
+
+

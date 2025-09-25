@@ -1,0 +1,9 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1758060901" />
+    <testcase name="test_a" classname="test_spi_con" file="/Users/maggieshi/Desktop/6205/lab02/sim/test_spi_con.py" lineno="48" time="0.012135982513427734" sim_time_ns="4660.001" ratio_time="383982.17819150526" />
+    <testcase name="test_basic_16bit_transfer" classname="test_spi_con" file="/Users/maggieshi/Desktop/6205/lab02/sim/test_spi_con.py" lineno="77" time="0.004133939743041992" sim_time_ns="1660.0010000000002" ratio_time="401554.2323262011" />
+    <testcase name="test_trigger_ignored_while_busy" classname="test_spi_con" file="/Users/maggieshi/Desktop/6205/lab02/sim/test_spi_con.py" lineno="110" time="0.004295825958251953" sim_time_ns="1660.0009999999993" ratio_time="386421.8467257186" />
+    <testcase name="test_copi_msb_on_start" classname="test_spi_con" file="/Users/maggieshi/Desktop/6205/lab02/sim/test_spi_con.py" lineno="147" time="0.0002529621124267578" sim_time_ns="50.001000000000204" ratio_time="197662.01159660777" />
+  </testsuite>
+</testsuites>
